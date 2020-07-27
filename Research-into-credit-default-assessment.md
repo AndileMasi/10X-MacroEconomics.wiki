@@ -10,3 +10,6 @@ The following link is a loo at how credit ratings agencies work. This informatio
 
 The following link is for a study done looking into the operations at Moody's.
 [Modeling the Effect of Macroeconomic Factors on Corporate Default and Credit Rating Transitions ](http://people.stern.nyu.edu/sfiglews/documents/DefaultModel_DEC2010.pdf)
+
+This article explains the credit default assessment specifically aligned with Basel III
+[A COMPLETE GUIDE TO CREDIT RISK MODELLING](https://www.listendata.com/2019/08/credit-risk-modelling.html)
